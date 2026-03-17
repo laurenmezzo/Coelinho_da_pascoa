@@ -1,0 +1,5 @@
+O site deve ser sobre comprar variados ovos de páscoa
+Aside deve ser aberto apenas após abrir um icone de carrinho
+Preferencialmente fazer:
+    uma página introdutória (promoções + prods principais + apresentação da loja ) 
+    uma pagina com todos os produtos
